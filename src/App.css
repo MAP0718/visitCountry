@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.country-list {
+  max-height: 200px; /* fixed height */
+  overflow-y: auto; /* scroll when too long */
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  background-color: #1f1f2f;
+  height: 200vh;
+  color: white;
+}
+
+.visit {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 columns */
+  grid-auto-rows: 60px; /* height of each row */
+  gap: 10px;
+}
